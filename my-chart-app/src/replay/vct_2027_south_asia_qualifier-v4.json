@@ -1,0 +1,1383 @@
+{
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "dates": "Nov 23 - Nov 29, 2026",
+  "region": "Pacific",
+  "matches": [
+    {
+      "stage": "Upper Quarterfinals",
+      "date": "Nov 23, 5:30 PM",
+      "team_1": "GodLike Esports",
+      "score_1": 2,
+      "team_2": "Trigger Point Esports",
+      "score_2": 0,
+      "winner": "GodLike Esports",
+      "format": "Bo3",
+      "bans": {
+        "GodLike Esports": [
+          "Sunset",
+          "Corrode"
+        ],
+        "Trigger Point Esports": [
+          "Abyss",
+          "Summit"
+        ]
+      },
+      "picks": {
+        "GodLike Esports": [
+          "Bind"
+        ],
+        "Trigger Point Esports": [
+          "Lotus"
+        ]
+      },
+      "decider": "Haven",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Bind",
+          "replay_data": "match_replay_2.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Lotus",
+          "replay_data": "match_replay_1.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Haven"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 2,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 3,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "pick",
+          "map": "Bind"
+        },
+        {
+          "step": 4,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 5,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 6,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Haven"
+        }
+      ],
+      "raw_veto": "GDL ban Sunset; TPE ban Abyss; GDL pick Bind; TPE pick Lotus; GDL ban Corrode; TPE ban Summit; Haven remains",
+      "match_id": "uqf_gdl_vs_tpe"
+    },
+    {
+      "stage": "Upper Quarterfinals",
+      "date": "Nov 23, 8:00 PM",
+      "team_1": "ZEXAR ESPORTS",
+      "score_1": 0,
+      "team_2": "SIGN Esports",
+      "score_2": 2,
+      "winner": "SIGN Esports",
+      "format": "Bo3",
+      "bans": {
+        "ZEXAR ESPORTS": [
+          "Lotus",
+          "Abyss"
+        ],
+        "SIGN Esports": [
+          "Summit",
+          "Bind"
+        ]
+      },
+      "picks": {
+        "ZEXAR ESPORTS": [
+          "Sunset"
+        ],
+        "SIGN Esports": [
+          "Corrode"
+        ]
+      },
+      "decider": "Haven",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Sunset",
+          "replay_data": "match_replay_3.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Corrode",
+          "replay_data": "match_replay_4.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Haven"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "ZEXAR ESPORTS",
+          "team_abbr": "ZXR",
+          "action": "ban",
+          "map": "Lotus"
+        },
+        {
+          "step": 2,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 3,
+          "team": "ZEXAR ESPORTS",
+          "team_abbr": "ZXR",
+          "action": "pick",
+          "map": "Sunset"
+        },
+        {
+          "step": 4,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "pick",
+          "map": "Corrode"
+        },
+        {
+          "step": 5,
+          "team": "ZEXAR ESPORTS",
+          "team_abbr": "ZXR",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 6,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Haven"
+        }
+      ],
+      "raw_veto": "ZXR ban Lotus; SGN ban Summit; ZXR pick Sunset; SGN pick Corrode; ZXR ban Abyss; SGN ban Bind; Haven remains",
+      "match_id": "uqf_zxr_vs_sgn"
+    },
+    {
+      "stage": "Upper Quarterfinals",
+      "date": "Nov 24, 3:00 PM",
+      "team_1": "Revenant XSpark",
+      "score_1": 2,
+      "team_2": "GOC Esports",
+      "score_2": 1,
+      "winner": "Revenant XSpark",
+      "format": "Bo3",
+      "bans": {
+        "Revenant XSpark": [
+          "Corrode",
+          "Lotus"
+        ],
+        "GOC Esports": [
+          "Bind",
+          "Abyss"
+        ]
+      },
+      "picks": {
+        "Revenant XSpark": [
+          "Haven"
+        ],
+        "GOC Esports": [
+          "Sunset"
+        ]
+      },
+      "decider": "Summit",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Haven",
+          "replay_data": "match_replay_6.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Sunset",
+          "replay_data": "match_replay_5.json"
+        },
+        {
+          "map_number": 3,
+          "map": "Summit",
+          "replay_data": "match_replay_7.json"
+        }
+      ],
+      "maps_unplayed": [],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 2,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 3,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "pick",
+          "map": "Haven"
+        },
+        {
+          "step": 4,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "pick",
+          "map": "Sunset"
+        },
+        {
+          "step": 5,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Lotus"
+        },
+        {
+          "step": 6,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Summit"
+        }
+      ],
+      "raw_veto": "RNTX ban Corrode; GOC ban Bind; RNTX pick Haven; GOC pick Sunset; RNTX ban Lotus; GOC ban Abyss; Summit remains",
+      "match_id": "uqf_rntx_vs_goc"
+    },
+    {
+      "stage": "Upper Quarterfinals",
+      "date": "Nov 24, 6:00 PM",
+      "team_1": "Kryon Esports",
+      "score_1": 2,
+      "team_2": "RANKERS",
+      "score_2": 1,
+      "winner": "Kryon Esports",
+      "format": "Bo3",
+      "bans": {
+        "Kryon Esports": [
+          "Abyss",
+          "Haven"
+        ],
+        "RANKERS": [
+          "Corrode",
+          "Summit"
+        ]
+      },
+      "picks": {
+        "Kryon Esports": [
+          "Lotus"
+        ],
+        "RANKERS": [
+          "Sunset"
+        ]
+      },
+      "decider": "Bind",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Lotus",
+          "replay_data": "match_replay_9.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Sunset",
+          "replay_data": "match_replay_8.json"
+        },
+        {
+          "map_number": 3,
+          "map": "Bind",
+          "replay_data": "match_replay_10.json"
+        }
+      ],
+      "maps_unplayed": [],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 2,
+          "team": "RANKERS",
+          "team_abbr": "RANK",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 3,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 4,
+          "team": "RANKERS",
+          "team_abbr": "RANK",
+          "action": "pick",
+          "map": "Sunset"
+        },
+        {
+          "step": 5,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Haven"
+        },
+        {
+          "step": 6,
+          "team": "RANKERS",
+          "team_abbr": "RANK",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Bind"
+        }
+      ],
+      "raw_veto": "KRN ban Abyss; RANK ban Corrode; KRN pick Lotus; RANK pick Sunset; KRN ban Haven; RANK ban Summit; Bind remains",
+      "match_id": "uqf_krn_vs_rank"
+    },
+    {
+      "stage": "Upper Semifinals",
+      "date": "Nov 25, 5:00 PM",
+      "team_1": "GodLike Esports",
+      "score_1": 2,
+      "team_2": "SIGN Esports",
+      "score_2": 1,
+      "winner": "GodLike Esports",
+      "format": "Bo3",
+      "bans": {
+        "GodLike Esports": [
+          "Abyss",
+          "Haven"
+        ],
+        "SIGN Esports": [
+          "Bind",
+          "Summit"
+        ]
+      },
+      "picks": {
+        "GodLike Esports": [
+          "Lotus"
+        ],
+        "SIGN Esports": [
+          "Corrode"
+        ]
+      },
+      "decider": "Sunset",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Lotus",
+          "replay_data": "match_replay_17.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Corrode",
+          "replay_data": "match_replay_16.json"
+        },
+        {
+          "map_number": 3,
+          "map": "Sunset",
+          "replay_data": "match_replay_18.json"
+        }
+      ],
+      "maps_unplayed": [],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 2,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 3,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 4,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "pick",
+          "map": "Corrode"
+        },
+        {
+          "step": 5,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Haven"
+        },
+        {
+          "step": 6,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Sunset"
+        }
+      ],
+      "raw_veto": "GDL ban Abyss; SGN ban Bind; GDL pick Lotus; SGN pick Corrode; GDL ban Haven; SGN ban Summit; Sunset remains",
+      "match_id": "usf_gdl_vs_sgn"
+    },
+    {
+      "stage": "Upper Semifinals",
+      "date": "Nov 26, 12:00 PM",
+      "team_1": "Revenant XSpark",
+      "score_1": 2,
+      "team_2": "Kryon Esports",
+      "score_2": 0,
+      "winner": "Revenant XSpark",
+      "format": "Bo3",
+      "bans": {
+        "Revenant XSpark": [
+          "Corrode",
+          "Sunset"
+        ],
+        "Kryon Esports": [
+          "Summit",
+          "Bind"
+        ]
+      },
+      "picks": {
+        "Revenant XSpark": [
+          "Haven"
+        ],
+        "Kryon Esports": [
+          "Lotus"
+        ]
+      },
+      "decider": "Abyss",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Lotus",
+          "replay_data": "match_replay_19.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Haven",
+          "replay_data": "match_replay_20.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Abyss"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 2,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 3,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 4,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "pick",
+          "map": "Haven"
+        },
+        {
+          "step": 5,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 6,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Abyss"
+        }
+      ],
+      "raw_veto": "KRN ban Summit; RNTX ban Corrode; KRN pick Lotus; RNTX pick Haven; KRN ban Bind; RNTX ban Sunset; Abyss remains",
+      "match_id": "usf_rntx_vs_krn"
+    },
+    {
+      "stage": "Upper Final",
+      "date": "Nov 27, 6:00 PM",
+      "team_1": "GodLike Esports",
+      "score_1": 0,
+      "team_2": "Revenant XSpark",
+      "score_2": 2,
+      "winner": "Revenant XSpark",
+      "format": "Bo3",
+      "bans": {
+        "GodLike Esports": [
+          "Summit",
+          "Corrode"
+        ],
+        "Revenant XSpark": [
+          "Bind",
+          "Lotus"
+        ]
+      },
+      "picks": {
+        "GodLike Esports": [
+          "Sunset"
+        ],
+        "Revenant XSpark": [
+          "Haven"
+        ]
+      },
+      "decider": "Abyss",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Sunset",
+          "replay_data": "match_replay_25.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Haven",
+          "replay_data": "match_replay_26.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Abyss"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 2,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 3,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "pick",
+          "map": "Sunset"
+        },
+        {
+          "step": 4,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "pick",
+          "map": "Haven"
+        },
+        {
+          "step": 5,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 6,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Lotus"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Abyss"
+        }
+      ],
+      "raw_veto": "GDL ban Summit; RNTX ban Bind; GDL pick Sunset; RNTX pick Haven; GDL ban Corrode; RNTX ban Lotus; Abyss remains",
+      "match_id": "uf_gdl_vs_rntx"
+    },
+    {
+      "stage": "Lower Round 1",
+      "date": "Nov 25, 12:00 PM",
+      "team_1": "Trigger Point Esports",
+      "score_1": 2,
+      "team_2": "ZEXAR ESPORTS",
+      "score_2": 1,
+      "winner": "Trigger Point Esports",
+      "format": "Bo3",
+      "bans": {
+        "Trigger Point Esports": [
+          "Bind",
+          "Sunset"
+        ],
+        "ZEXAR ESPORTS": [
+          "Abyss",
+          "Summit"
+        ]
+      },
+      "picks": {
+        "Trigger Point Esports": [
+          "Lotus"
+        ],
+        "ZEXAR ESPORTS": [
+          "Haven"
+        ]
+      },
+      "decider": "Corrode",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Haven",
+          "replay_data": "match_replay_11.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Lotus",
+          "replay_data": "match_replay_12.json"
+        },
+        {
+          "map_number": 3,
+          "map": "Corrode",
+          "replay_data": "match_replay_13.json"
+        }
+      ],
+      "maps_unplayed": [],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "ZEXAR ESPORTS",
+          "team_abbr": "ZXR",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 2,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 3,
+          "team": "ZEXAR ESPORTS",
+          "team_abbr": "ZXR",
+          "action": "pick",
+          "map": "Haven"
+        },
+        {
+          "step": 4,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 5,
+          "team": "ZEXAR ESPORTS",
+          "team_abbr": "ZXR",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 6,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Corrode"
+        }
+      ],
+      "raw_veto": "ZXR ban Abyss; TPE ban Bind; ZXR pick Haven; TPE pick Lotus; ZXR ban Summit; TPE ban Sunset; Corrode remains",
+      "match_id": "lr1_tpe_vs_zxr"
+    },
+    {
+      "stage": "Lower Round 1",
+      "date": "Nov 25, 12:00 PM",
+      "team_1": "GOC Esports",
+      "score_1": 2,
+      "team_2": "RANKERS",
+      "score_2": 0,
+      "winner": "GOC Esports",
+      "format": "Bo3",
+      "bans": {
+        "GOC Esports": [
+          "Bind",
+          "Lotus"
+        ],
+        "RANKERS": [
+          "Corrode",
+          "Abyss"
+        ]
+      },
+      "picks": {
+        "GOC Esports": [
+          "Summit"
+        ],
+        "RANKERS": [
+          "Sunset"
+        ]
+      },
+      "decider": "Haven",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Summit",
+          "replay_data": "match_replay_14.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Sunset",
+          "replay_data": "match_replay_15.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Haven"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 2,
+          "team": "RANKERS",
+          "team_abbr": "RANK",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 3,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "pick",
+          "map": "Summit"
+        },
+        {
+          "step": 4,
+          "team": "RANKERS",
+          "team_abbr": "RANK",
+          "action": "pick",
+          "map": "Sunset"
+        },
+        {
+          "step": 5,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "ban",
+          "map": "Lotus"
+        },
+        {
+          "step": 6,
+          "team": "RANKERS",
+          "team_abbr": "RANK",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Haven"
+        }
+      ],
+      "raw_veto": "GOC ban Bind; RANK ban Corrode; GOC pick Summit; RANK pick Sunset; GOC ban Lotus; RANK ban Abyss; Haven remains",
+      "match_id": "lr1_goc_vs_rank"
+    },
+    {
+      "stage": "Lower Round 2",
+      "date": "Nov 26, 6:00 PM",
+      "team_1": "Kryon Esports",
+      "score_1": 2,
+      "team_2": "Trigger Point Esports",
+      "score_2": 0,
+      "winner": "Kryon Esports",
+      "format": "Bo3",
+      "bans": {
+        "Kryon Esports": [
+          "Summit",
+          "Abyss"
+        ],
+        "Trigger Point Esports": [
+          "Corrode",
+          "Sunset"
+        ]
+      },
+      "picks": {
+        "Kryon Esports": [
+          "Bind"
+        ],
+        "Trigger Point Esports": [
+          "Lotus"
+        ]
+      },
+      "decider": "Haven",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Bind",
+          "replay_data": "match_replay_21.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Lotus",
+          "replay_data": "match_replay_22.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Haven"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 2,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 3,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Bind"
+        },
+        {
+          "step": 4,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 5,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 6,
+          "team": "Trigger Point Esports",
+          "team_abbr": "TPE",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Haven"
+        }
+      ],
+      "raw_veto": "KRN ban Summit; TPE ban Corrode; KRN pick Bind; TPE pick Lotus; KRN ban Abyss; TPE ban Sunset; Haven remains",
+      "match_id": "lr2_krn_vs_tpe"
+    },
+    {
+      "stage": "Lower Round 2",
+      "date": "Nov 26, 3:00 PM",
+      "team_1": "SIGN Esports",
+      "score_1": 2,
+      "team_2": "GOC Esports",
+      "score_2": 0,
+      "winner": "SIGN Esports",
+      "format": "Bo3",
+      "bans": {
+        "SIGN Esports": [
+          "Abyss",
+          "Bind"
+        ],
+        "GOC Esports": [
+          "Sunset",
+          "Haven"
+        ]
+      },
+      "picks": {
+        "SIGN Esports": [
+          "Corrode"
+        ],
+        "GOC Esports": [
+          "Summit"
+        ]
+      },
+      "decider": "Lotus",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Corrode",
+          "replay_data": "match_replay_23.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Summit",
+          "replay_data": "match_replay_24.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Lotus"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 2,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 3,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "pick",
+          "map": "Corrode"
+        },
+        {
+          "step": 4,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "pick",
+          "map": "Summit"
+        },
+        {
+          "step": 5,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 6,
+          "team": "GOC Esports",
+          "team_abbr": "GOC",
+          "action": "ban",
+          "map": "Haven"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Lotus"
+        }
+      ],
+      "raw_veto": "SGN ban Abyss; GOC ban Sunset; SGN pick Corrode; GOC pick Summit; SGN ban Bind; GOC ban Haven; Lotus remains",
+      "match_id": "lr2_sgn_vs_goc"
+    },
+    {
+      "stage": "Lower Round 3",
+      "date": "Nov 27, 3:00 PM",
+      "team_1": "Kryon Esports",
+      "score_1": 2,
+      "team_2": "SIGN Esports",
+      "score_2": 0,
+      "winner": "Kryon Esports",
+      "format": "Bo3",
+      "bans": {
+        "Kryon Esports": [
+          "Bind",
+          "Sunset"
+        ],
+        "SIGN Esports": [
+          "Abyss",
+          "Summit"
+        ]
+      },
+      "picks": {
+        "Kryon Esports": [
+          "Lotus"
+        ],
+        "SIGN Esports": [
+          "Corrode"
+        ]
+      },
+      "decider": "Haven",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Lotus",
+          "replay_data": "match_replay_28.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Corrode",
+          "replay_data": "match_replay_27.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Haven"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 2,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Abyss"
+        },
+        {
+          "step": 3,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 4,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "pick",
+          "map": "Corrode"
+        },
+        {
+          "step": 5,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 6,
+          "team": "SIGN Esports",
+          "team_abbr": "SGN",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Haven"
+        }
+      ],
+      "raw_veto": "KRN ban Bind; SGN ban Abyss; KRN pick Lotus; SGN pick Corrode; KRN ban Sunset; SGN ban Summit; Haven remains",
+      "match_id": "lr3_krn_vs_sgn"
+    },
+    {
+      "stage": "Lower Final",
+      "date": "Nov 28, 3:00 PM",
+      "team_1": "GodLike Esports",
+      "score_1": 1,
+      "team_2": "Kryon Esports",
+      "score_2": 3,
+      "winner": "Kryon Esports",
+      "format": "Bo5",
+      "bans": {
+        "GodLike Esports": [
+          "Summit"
+        ],
+        "Kryon Esports": [
+          "Sunset"
+        ]
+      },
+      "picks": {
+        "GodLike Esports": [
+          "Bind",
+          "Haven"
+        ],
+        "Kryon Esports": [
+          "Lotus",
+          "Abyss"
+        ]
+      },
+      "decider": "Corrode",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Bind",
+          "replay_data": "match_replay_29.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Lotus",
+          "replay_data": "match_replay_30.json"
+        },
+        {
+          "map_number": 3,
+          "map": "Haven",
+          "replay_data": "match_replay_32.json"
+        },
+        {
+          "map_number": 4,
+          "map": "Abyss",
+          "replay_data": "match_replay_31.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Corrode"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "ban",
+          "map": "Summit"
+        },
+        {
+          "step": 2,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Sunset"
+        },
+        {
+          "step": 3,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "pick",
+          "map": "Bind"
+        },
+        {
+          "step": 4,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 5,
+          "team": "GodLike Esports",
+          "team_abbr": "GDL",
+          "action": "pick",
+          "map": "Haven"
+        },
+        {
+          "step": 6,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Abyss"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Corrode"
+        }
+      ],
+      "raw_veto": "GDL ban Summit; KRN ban Sunset; GDL pick Bind; KRN pick Lotus; GDL pick Haven; KRN pick Abyss; Corrode remains",
+      "match_id": "lf_gdl_vs_krn"
+    },
+    {
+      "stage": "Grand Final",
+      "date": "Nov 29, 4:00 PM",
+      "team_1": "Revenant XSpark",
+      "score_1": 3,
+      "team_2": "Kryon Esports",
+      "score_2": 1,
+      "winner": "Revenant XSpark",
+      "format": "Bo5",
+      "bans": {
+        "Revenant XSpark": [
+          "Bind"
+        ],
+        "Kryon Esports": [
+          "Corrode"
+        ]
+      },
+      "picks": {
+        "Revenant XSpark": [
+          "Abyss",
+          "Haven"
+        ],
+        "Kryon Esports": [
+          "Lotus",
+          "Sunset"
+        ]
+      },
+      "decider": "Summit",
+      "maps_played": [
+        {
+          "map_number": 1,
+          "map": "Abyss",
+          "replay_data": "match_replay_33.json"
+        },
+        {
+          "map_number": 2,
+          "map": "Lotus",
+          "replay_data": "match_replay_34.json"
+        },
+        {
+          "map_number": 3,
+          "map": "Haven",
+          "replay_data": "match_replay_35.json"
+        },
+        {
+          "map_number": 4,
+          "map": "Sunset",
+          "replay_data": "match_replay_36.json"
+        }
+      ],
+      "maps_unplayed": [
+        "Summit"
+      ],
+      "veto_sequence": [
+        {
+          "step": 1,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "ban",
+          "map": "Bind"
+        },
+        {
+          "step": 2,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "ban",
+          "map": "Corrode"
+        },
+        {
+          "step": 3,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "pick",
+          "map": "Abyss"
+        },
+        {
+          "step": 4,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Lotus"
+        },
+        {
+          "step": 5,
+          "team": "Revenant XSpark",
+          "team_abbr": "RNTX",
+          "action": "pick",
+          "map": "Haven"
+        },
+        {
+          "step": 6,
+          "team": "Kryon Esports",
+          "team_abbr": "KRN",
+          "action": "pick",
+          "map": "Sunset"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "decider",
+          "map": "Summit"
+        }
+      ],
+      "raw_veto": "RNTX ban Bind; KRN ban Corrode; RNTX pick Abyss; KRN pick Lotus; RNTX pick Haven; KRN pick Sunset; Summit remains",
+      "match_id": "gf_rntx_vs_krn"
+    }
+  ]
+}

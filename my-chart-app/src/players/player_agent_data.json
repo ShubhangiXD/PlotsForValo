@@ -1,0 +1,361 @@
+[
+  {
+    "player": "Paradox",
+    "team": "GODL",
+    "agents": [
+      { "agent": "Raze", "role": "Duelist" },
+      { "agent": "Brimstone", "role": "Controller" },
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Sage", "role": "Sentinel" },
+      { "agent": "Waylay", "role": "Duelist" },
+      { "agent": "Cypher", "role": "Sentinel" },
+      { "agent": "Breach", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "karam1L",
+    "team": "GODL",
+    "agents": [
+      { "agent": "Chamber", "role": "Sentinel" },
+      { "agent": "Neon", "role": "Duelist" },
+      { "agent": "Yoru", "role": "Duelist" },
+      { "agent": "Cypher", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "sayoo",
+    "team": "GODL",
+    "agents": [
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Viper", "role": "Controller" },
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Cypher", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "azys",
+    "team": "GODL",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" },
+      { "agent": "Raze", "role": "Duelist" },
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Waylay", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "RvK",
+    "team": "GODL",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Skye", "role": "Initiator" },
+      { "agent": "Fade", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "CortezZ",
+    "team": "TPE",
+    "agents": [
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Skye", "role": "Initiator" },
+      { "agent": "Brimstone", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "SangraM",
+    "team": "TPE",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Brimstone", "role": "Controller" },
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Skye", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "WEELJACK",
+    "team": "TPE",
+    "agents": [
+      { "agent": "Cypher", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "hypeF",
+    "team": "TPE",
+    "agents": [
+      { "agent": "Hush", "role": "Duelist" },
+      { "agent": "Raze", "role": "Duelist" },
+      { "agent": "Phoenix", "role": "Duelist" },
+      { "agent": "Waylay", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "RaJ",
+    "team": "TPE",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "Pace",
+    "team": "TPE",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "BlooDy13",
+    "team": "ZXR",
+    "agents": [
+      { "agent": "Phoenix", "role": "Duelist" },
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "fluxx",
+    "team": "ZXR",
+    "agents": [
+      { "agent": "Chamber", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "OBITO",
+    "team": "ZXR",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Iso", "role": "Duelist" },
+      { "agent": "Waylay", "role": "Duelist" },
+      { "agent": "Raze", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "howaboutn0",
+    "team": "ZXR",
+    "agents": [
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Fade", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "GhostyXD",
+    "team": "ZXR",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" },
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "Yuvi",
+    "team": "SGN",
+    "agents": [
+      { "agent": "Phoenix", "role": "Duelist" },
+      { "agent": "Waylay", "role": "Duelist" },
+      { "agent": "Yoru", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "Russ",
+    "team": "SGN",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "Garv",
+    "team": "SGN",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "Deadly10",
+    "team": "SGN",
+    "agents": [
+      { "agent": "Cypher", "role": "Sentinel" },
+      { "agent": "Chamber", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "tricky",
+    "team": "SGN",
+    "agents": [
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Fade", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "deecee",
+    "team": "RNTX",
+    "agents": [
+      { "agent": "Cypher", "role": "Sentinel" },
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Yoru", "role": "Duelist" },
+      { "agent": "Chamber", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "Lightningfast",
+    "team": "RNTX",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" },
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "venka",
+    "team": "RNTX",
+    "agents": [
+      { "agent": "Yoru", "role": "Duelist" },
+      { "agent": "Phoenix", "role": "Duelist" },
+      { "agent": "Raze", "role": "Duelist" },
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Waylay", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "hoax",
+    "team": "RNTX",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Sage", "role": "Sentinel" },
+      { "agent": "Harbor", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "hellff",
+    "team": "RNTX",
+    "agents": [
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Chamber", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "Makaveli",
+    "team": "GOC",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Fade", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "SynX",
+    "team": "GOC",
+    "agents": [
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Cypher", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "Xeon",
+    "team": "GOC",
+    "agents": [
+      { "agent": "Sage", "role": "Sentinel" },
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "khelthuzad",
+    "team": "GOC",
+    "agents": [
+      { "agent": "Chamber", "role": "Sentinel" },
+      { "agent": "Neon", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "Envy2k",
+    "team": "GOC",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" },
+      { "agent": "Yoru", "role": "Duelist" },
+      { "agent": "Waylay", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "Trinity",
+    "team": "KRN",
+    "agents": [
+      { "agent": "Neon", "role": "Duelist" },
+      { "agent": "Raze", "role": "Duelist" },
+      { "agent": "Jett", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "Rinsat",
+    "team": "KRN",
+    "agents": [
+      { "agent": "Cypher", "role": "Sentinel" },
+      { "agent": "Chamber", "role": "Sentinel" },
+      { "agent": "Vyse", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "Kohliii",
+    "team": "KRN",
+    "agents": [
+      { "agent": "Omen", "role": "Controller" },
+      { "agent": "Brimstone", "role": "Controller" },
+      { "agent": "Sova", "role": "Initiator" }
+    ]
+  },
+  {
+    "player": "Dpwhyyy",
+    "team": "KRN",
+    "agents": [
+      { "agent": "Waylay", "role": "Duelist" },
+      { "agent": "Phoenix", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "r1seN",
+    "team": "KRN",
+    "agents": [
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Sova", "role": "Initiator" },
+      { "agent": "Harbor", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "Zephe",
+    "team": "RANK",
+    "agents": [
+      { "agent": "Veto", "role": "Sentinel" },
+      { "agent": "Raze", "role": "Duelist" },
+      { "agent": "Chamber", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "Larper",
+    "team": "RANK",
+    "agents": [
+      { "agent": "Fade", "role": "Initiator" },
+      { "agent": "Waylay", "role": "Duelist" }
+    ]
+  },
+  {
+    "player": "admr",
+    "team": "RANK",
+    "agents": [
+      { "agent": "Cypher", "role": "Sentinel" },
+      { "agent": "Clove", "role": "Controller" },
+      { "agent": "Omen", "role": "Controller" }
+    ]
+  },
+  {
+    "player": "YASH",
+    "team": "RANK",
+    "agents": [
+      { "agent": "Iso", "role": "Duelist" },
+      { "agent": "Cypher", "role": "Sentinel" }
+    ]
+  },
+  {
+    "player": "Kladenstein",
+    "team": "RANK",
+    "agents": [
+      { "agent": "Waylay", "role": "Duelist" },
+      { "agent": "Yoru", "role": "Duelist" },
+      { "agent": "Fade", "role": "Initiator" }
+    ]
+  }
+]

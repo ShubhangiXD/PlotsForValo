@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111214">
+    <title>Dashboard calculations</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #b7b9bb;
+        background: #111214;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background: #111214;
+      }
+
+      main {
+        width: min(100% - 40px, 920px);
+        margin: 0 auto;
+        padding: 38px 0 48px;
+      }
+
+      .eyebrow,
+      h2 {
+        color: #888b8e;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      header {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 22px;
+      }
+
+      .eyebrow {
+        margin: 0 0 7px;
+      }
+
+      h1 {
+        margin: 0;
+        color: #f0f0f0;
+        font-size: 24px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      a {
+        color: #c1c5c8;
+        font-size: 11px;
+        text-decoration-color: #555b60;
+        text-underline-offset: 3px;
+      }
+
+      a:hover {
+        color: #fff;
+      }
+
+      .intro {
+        margin: 0 0 14px;
+        color: #a6a8aa;
+        font-size: 12px;
+        line-height: 1.65;
+      }
+
+      section {
+        margin-top: 12px;
+        padding: 16px 18px;
+        border: 1px solid #303235;
+        border-radius: 7px;
+        background: #191a1c;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+      }
+
+      h3 {
+        margin: 15px 0 5px;
+        color: #dedfe0;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      p,
+      li {
+        color: #a6a8aa;
+        font-size: 11px;
+        line-height: 1.65;
+      }
+
+      p {
+        margin: 6px 0;
+      }
+
+      ul {
+        margin: 6px 0;
+        padding-left: 18px;
+      }
+
+      li + li {
+        margin-top: 3px;
+      }
+
+      code {
+        padding: 1px 4px;
+        border: 1px solid #303235;
+        border-radius: 3px;
+        color: #d3d5d6;
+        background: #141517;
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 10px;
+      }
+
+      .note {
+        padding-left: 10px;
+        border-left: 2px solid #575d62;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          width: min(100% - 24px, 560px);
+          padding-top: 24px;
+        }
+
+        header {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">VALORANT / MATCH ANALYTICS</p>
+          <h1>How dashboard values are calculated</h1>
+        </div>
+        <a href="/">Back to dashboard</a>
+      </header>
+
+      <p class="intro">
+        The dashboard derives team, economy, and round-outcome statistics from the map replay files
+        referenced by each match's <code>maps_played[].replay_data</code> field in the tournament file.
+      </p>
+
+      <section>
+        <h2>Team selection and summary</h2>
+        <ul>
+          <li><strong>Team dropdown:</strong> player names in each replay roster are matched to organizations in <code>team_data.json</code>. The roster's A/B side is then associated with that organization. Only organizations found in both the replay rosters and team data appear.</li>
+          <li><strong>Matches:</strong> number of distinct tournament <code>match_id</code> values with linked maps that include the selected organization.</li>
+          <li><strong>Rounds analyzed:</strong> number of rounds for that organization across those linked map replays.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Table columns</h2>
+        <ul>
+          <li><strong>TEAM:</strong> percentage for the selected organization.</li>
+          <li><strong>ALL:</strong> pooled percentage across all mapped organizations in all loaded replays. It is calculated from combined rounds, not by averaging each organization's percentage.</li>
+          <li><strong>N:</strong> number of selected-organization rounds matching that row. In the economy panel, this is the sample size for the win rate. In the round-end panel, it is the number of rounds ending in that outcome.</li>
+          <li>Percentages are rounded to the nearest whole number. <code>--</code> means there were no rounds in the percentage's denominator.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Map pool and veto</h2>
+        <p>Map rows are built from the tournament's played, unplayed, picked, banned, and decider maps. Replay stats use the replay file linked to each played map.</p>
+        <ul>
+          <li><strong>W-L:</strong> map wins and losses for the selected team. Each linked map counts as one win if its side won more rounds than the opponent, or one loss if it won fewer.</li>
+          <li><strong>ATK / DEF:</strong> selected-team round win rates on that map while attacking or defending, based on the replay's round attacker and winner fields.</li>
+          <li><strong>LG:</strong> pooled attack or defense win rate for all mapped teams on that map across linked replays.</li>
+          <li><strong>PICK / BAN / DEC:</strong> how many times the selected team picked, banned, or the match used that map as its decider, from the tournament match metadata.</li>
+          <li><strong>SIDE CHOSEN:</strong> counts of the selected team starting on attack or defense, using the first replay round for each map appearance.</li>
+          <li><strong>Veto known for X of Y matches:</strong> Y is the selected team's tournament match count; X counts matches with veto sequence, pick, ban, and decider data available.</li>
+        </ul>
+        <p>If a map has no linked replay, its W-L is <code>0-0</code> and its ATK/DEF rates show <code>--</code>; veto counts can still appear from tournament data.</p>
+      </section>
+
+      <section>
+        <h2>Players</h2>
+        <p>Player performance is read from <code>src/players/player_stats.csv</code>. The Report page shows only the selected team's players. The separate Player page shows all league players by default and has an independent team filter. Every CSV row is treated as one player-map appearance, including repeated player/team/map rows.</p>
+        <ul>
+          <li><strong>Rating, ACS, ADR, KAST, HS%, FK, and FD:</strong> arithmetic means of each player's per-map CSV values. Percentages are averaged as percentages.</li>
+          <li><strong>K / D / A:</strong> arithmetic mean kills, deaths, and assists per player-map row. <strong>KDA:</strong> the mean per-map ratio <code>(K + A) / D</code>.</li>
+          <li><strong>Role:</strong> the player's most common CSV role; tied roles display Flex. Map-specific role comparisons use the role listed on each individual row.</li>
+          <li><strong>Radar chart:</strong> click a player's name to expand it. It compares that player's mean across appearances with the OQ mean across all CSV rows and the same-role mean for each map the player appeared on. Each of the six chart metrics is indexed to its OQ mean, where 100 means equal to the OQ average.</li>
+          <li><strong>MAP APPS:</strong> number of CSV rows for that player and team.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Team/map attack analytics</h2>
+        <p>Open this separate page by selecting a map in the selected team's Map Pool and Veto table. The MAP selector defaults to All maps, combining linked replays across the team's maps; selecting an individual map narrows the calculations. LG values use the same map selection across mapped teams.</p>
+        <ul>
+          <li><strong>Attack / defense rounds:</strong> selected-team wins divided by its attack rounds or defense rounds, respectively. LG rates use all mapped teams' rounds on the same side in the current map selection. The panel displays separate round counts and win rates for each side.</li>
+          <li><strong>Pace / First kill:</strong> mean timestamp of the first kill event in the selected team's attack rounds, in seconds. <strong>Plant:</strong> mean timestamp of spike-plant events in those rounds. Replay event timestamps are milliseconds on the round timeline and are displayed as seconds from barrier drop.</li>
+          <li><strong>Fast hit:</strong> plants before 30 seconds divided by all recorded plants. <strong>Late plant:</strong> plants at or after 70 seconds divided by all recorded plants.</li>
+          <li><strong>Team-wide pace:</strong> Rush, Fast, Default, Late, and No plant round counts, shares, and win rates come from <code>src/players/round_pace-v3.json</code>. This source has no map breakdown, so these rows do not change when an individual map is selected. A missing win rate is shown as --.</li>
+          <li><strong>Opening duels:</strong> selected-team opening kills divided by attack rounds with a recorded first kill. The LG rate uses the same calculation across mapped teams' attack rounds in the current map selection.</li>
+          <li><strong>Opening deaths traded:</strong> selected-team opening deaths followed by a teammate killing the opening killer within 5 seconds, divided by opening deaths.</li>
+          <li><strong>Opening kills traded back:</strong> selected-team opening killers eliminated by the defending team within 5 seconds, divided by opening kills.</li>
+          <li><strong>Who opens / SHARE:</strong> a player's opening kills divided by the selected team's opening kills. <strong>WON:</strong> selected-team round win rate when that player gets the first kill. <strong>N:</strong> that player's opening-kill count.</li>
+          <li>Plant-site labels are omitted because replay coordinates are not tied to validated A/B site boundaries.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Economy</h2>
+        <p>Economy percentages are round win rates: selected-team wins in the row divided by selected-team rounds matching the row. The ALL rate uses the same formula over all mapped team-rounds.</p>
+        <h3>Buy type estimate</h3>
+        <p>The app averages the starting <code>loadoutValue</code> across the selected side's players. It uses each player's state at <code>t: 0</code>, or that player's first stored state if no zero-time state exists. Players without a numeric loadout value are left out of the average.</p>
+        <ul>
+          <li><strong>Pistol:</strong> round 1 or 13, regardless of loadout value.</li>
+          <li><strong>Eco:</strong> average loadout below 2,000.</li>
+          <li><strong>Force buy:</strong> average loadout from 2,000 up to (but not including) 3,900.</li>
+          <li><strong>Full buy:</strong> average loadout of 3,900 or higher.</li>
+          <li>If no numeric loadout values are available, the buy type is unknown and does not match Eco, Force buy, or Full buy rows.</li>
+        </ul>
+        <h3>Economy rows</h3>
+        <ul>
+          <li><strong>Pistol:</strong> round 1 and round 13.</li>
+          <li><strong>Anti-eco (opponent at least 30% lower):</strong> a non-pistol round where the opponent's average starting loadout value is at most 70% of the selected team's average. This can occur in any round; it is not limited to rounds after a pistol win.</li>
+          <li><strong>Round 2 after a pistol loss:</strong> round 2 or 14, when the selected team lost the preceding pistol round.</li>
+          <li><strong>Eco, Force buy, Full buy:</strong> rounds classified by the loadout thresholds above.</li>
+          <li><strong>Operator bought, attack / defense:</strong> selected-team rounds where at least one player's <code>t: 0</code> state has <code>weapon: "Operator"</code>, split by whether the selected team is attacking or defending. TEAM and ALL show the win rate for eligible rounds; N is the selected team's eligible-round count.</li>
+          <li><strong>Force buy after a loss:</strong> a Force buy round where the selected team lost the preceding round. This is inferred from loadout value and the previous round's winner; purchases are not recorded directly.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How rounds end</h2>
+        <p>Rounds are split into <strong>ATTACK</strong> and <strong>DEFENSE</strong> according to whether the selected team's roster side matches the replay's attacking side for that round.</p>
+        <p>Each row's TEAM and ALL percentages are the count of rounds matching that outcome divided by all rounds for that team and phase. N is the selected team's outcome count.</p>
+        <h3>Attack outcomes</h3>
+        <ul>
+          <li><strong>Won by elimination:</strong> team won; replay win type is <code>opponentEliminated</code>.</li>
+          <li><strong>Won on the spike:</strong> team won; win type is <code>bombExploded</code>.</li>
+          <li><strong>Lost to elimination:</strong> team lost; win type is <code>opponentEliminated</code>.</li>
+          <li><strong>Lost post-plant (defused):</strong> team lost; win type is <code>bombDefused</code>.</li>
+          <li><strong>Lost to the clock:</strong> team lost; win type is <code>timeExpired</code>.</li>
+        </ul>
+        <h3>Defense outcomes</h3>
+        <ul>
+          <li><strong>Won by elimination:</strong> team won; win type is <code>opponentEliminated</code>.</li>
+          <li><strong>Won by defuse:</strong> team won; win type is <code>bombDefused</code>.</li>
+          <li><strong>Won on the clock:</strong> team won; win type is <code>timeExpired</code>.</li>
+          <li><strong>Lost to elimination:</strong> team lost; win type is <code>opponentEliminated</code>.</li>
+          <li><strong>Lost to a detonation:</strong> team lost; win type is <code>bombExploded</code>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Data limitations</h2>
+        <p class="note">Buy types and the 30% anti-eco gap are estimates based on starting loadout values, not verified purchase events. ALL reflects only the replay files currently included in the app, not an external league average.</p>
+        <p>To include a map replay, place its JSON file in <code>src/replay</code> using the <code>match_replay_*.json</code> filename pattern, then set that map's <code>replay_data</code> value to the sibling filename (for example, <code>match_replay_2.json</code>). These references are resolved per tournament match; adding a file alone does not include it. Player names must also exist in <code>team_data.json</code> for their teams to be attributed.</p>
+      </section>
+    </main>
+  </body>
+</html>

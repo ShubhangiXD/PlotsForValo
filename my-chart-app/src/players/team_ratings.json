@@ -1,0 +1,66 @@
+[
+  {
+    "team": "Revenant XSpark",
+    "region": "APAC",
+    "rating": 1550,
+    "rating_deviation": 83,
+    "active_rank": 53,
+    "regional_rank": 20
+  },
+  {
+    "team": "GOC Esports",
+    "region": "APAC",
+    "rating": 1355,
+    "rating_deviation": 111,
+    "active_rank": 234,
+    "regional_rank": 70
+  },
+  {
+    "team": "GodLike Esports",
+    "region": "APAC",
+    "rating": 1495,
+    "rating_deviation": 88,
+    "active_rank": 84,
+    "regional_rank": 28
+  },
+  {
+    "team": "Kryon Esports",
+    "region": "APAC",
+    "rating": 1476,
+    "rating_deviation": 103,
+    "active_rank": 99,
+    "regional_rank": 32
+  },
+  {
+    "team": "RANKERS",
+    "region": "APAC",
+    "rating": 1235,
+    "rating_deviation": 142,
+    "active_rank": 422,
+    "regional_rank": 128
+  },
+  {
+    "team": "SIGN Esports",
+    "region": "APAC",
+    "rating": 1431,
+    "rating_deviation": 96,
+    "active_rank": 153,
+    "regional_rank": 46
+  },
+  {
+    "team": "Trigger Point Esports",
+    "region": "APAC",
+    "rating": 1180,
+    "rating_deviation": 143,
+    "active_rank": 542,
+    "regional_rank": 156
+  },
+  {
+    "team": "ZEXAR ESPORTS",
+    "region": "APAC",
+    "rating": 1121,
+    "rating_deviation": 161,
+    "active_rank": 690,
+    "regional_rank": 190
+  }
+]

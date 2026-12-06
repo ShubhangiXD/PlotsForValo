@@ -1,0 +1,242 @@
+[
+  {
+    "team": "Revenant XSpark",
+    "pace": {
+      "Rush": {
+        "rounds": 16,
+        "share_pct": 6,
+        "won_pct": 81
+      },
+      "Fast": {
+        "rounds": 104,
+        "share_pct": 38,
+        "won_pct": 81
+      },
+      "Default": {
+        "rounds": 63,
+        "share_pct": 23,
+        "won_pct": 86
+      },
+      "Late": {
+        "rounds": 58,
+        "share_pct": 21,
+        "won_pct": 60
+      },
+      "No plant": {
+        "rounds": 33,
+        "share_pct": 12,
+        "won_pct": 9
+      }
+    }
+  },
+  {
+    "team": "GOC Esports",
+    "pace": {
+      "Rush": {
+        "rounds": 8,
+        "share_pct": 4,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 59,
+        "share_pct": 31,
+        "won_pct": 80
+      },
+      "Default": {
+        "rounds": 43,
+        "share_pct": 22,
+        "won_pct": 79
+      },
+      "Late": {
+        "rounds": 29,
+        "share_pct": 15,
+        "won_pct": 76
+      },
+      "No plant": {
+        "rounds": 54,
+        "share_pct": 28,
+        "won_pct": 11
+      }
+    }
+  },
+  {
+    "team": "GodLike Esports",
+    "pace": {
+      "Rush": {
+        "rounds": 3,
+        "share_pct": 1,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 68,
+        "share_pct": 30,
+        "won_pct": 78
+      },
+      "Default": {
+        "rounds": 48,
+        "share_pct": 21,
+        "won_pct": 73
+      },
+      "Late": {
+        "rounds": 44,
+        "share_pct": 19,
+        "won_pct": 68
+      },
+      "No plant": {
+        "rounds": 64,
+        "share_pct": 28,
+        "won_pct": 13
+      }
+    }
+  },
+  {
+    "team": "Kryon Esports",
+    "pace": {
+      "Rush": {
+        "rounds": 5,
+        "share_pct": 1,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 82,
+        "share_pct": 23,
+        "won_pct": 79
+      },
+      "Default": {
+        "rounds": 79,
+        "share_pct": 22,
+        "won_pct": 86
+      },
+      "Late": {
+        "rounds": 102,
+        "share_pct": 28,
+        "won_pct": 79
+      },
+      "No plant": {
+        "rounds": 96,
+        "share_pct": 26,
+        "won_pct": 14
+      }
+    }
+  },
+  {
+    "team": "RANKERS",
+    "pace": {
+      "Rush": {
+        "rounds": 6,
+        "share_pct": 4,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 42,
+        "share_pct": 29,
+        "won_pct": 71
+      },
+      "Default": {
+        "rounds": 25,
+        "share_pct": 17,
+        "won_pct": 80
+      },
+      "Late": {
+        "rounds": 19,
+        "share_pct": 13,
+        "won_pct": 68
+      },
+      "No plant": {
+        "rounds": 53,
+        "share_pct": 37,
+        "won_pct": 9
+      }
+    }
+  },
+  {
+    "team": "SIGN Esports",
+    "pace": {
+      "Rush": {
+        "rounds": 9,
+        "share_pct": 5,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 55,
+        "share_pct": 32,
+        "won_pct": 78
+      },
+      "Default": {
+        "rounds": 33,
+        "share_pct": 19,
+        "won_pct": 82
+      },
+      "Late": {
+        "rounds": 32,
+        "share_pct": 18,
+        "won_pct": 66
+      },
+      "No plant": {
+        "rounds": 45,
+        "share_pct": 26,
+        "won_pct": 11
+      }
+    }
+  },
+  {
+    "team": "Trigger Point Esports",
+    "pace": {
+      "Rush": {
+        "rounds": 1,
+        "share_pct": 1,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 39,
+        "share_pct": 21,
+        "won_pct": 69
+      },
+      "Default": {
+        "rounds": 37,
+        "share_pct": 20,
+        "won_pct": 84
+      },
+      "Late": {
+        "rounds": 45,
+        "share_pct": 25,
+        "won_pct": 58
+      },
+      "No plant": {
+        "rounds": 60,
+        "share_pct": 33,
+        "won_pct": 2
+      }
+    }
+  },
+  {
+    "team": "ZEXAR ESPORTS",
+    "pace": {
+      "Rush": {
+        "rounds": 1,
+        "share_pct": 1,
+        "won_pct": null
+      },
+      "Fast": {
+        "rounds": 36,
+        "share_pct": 26,
+        "won_pct": 69
+      },
+      "Default": {
+        "rounds": 28,
+        "share_pct": 20,
+        "won_pct": 79
+      },
+      "Late": {
+        "rounds": 36,
+        "share_pct": 26,
+        "won_pct": 61
+      },
+      "No plant": {
+        "rounds": 38,
+        "share_pct": 27,
+        "won_pct": 8
+      }
+    }
+  }
+]
