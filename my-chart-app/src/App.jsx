@@ -186,6 +186,18 @@ const playerRadarMetrics = [
   { key: 'hs', label: 'HS%' },
 ]
 
+const playerCompareMetrics = [
+  { key: 'rating', label: 'Average rating' },
+  { key: 'kdr', label: 'K/D' },
+  { key: 'kills', label: 'Kills' },
+  { key: 'deaths', label: 'Deaths', lowerIsBetter: true },
+  { key: 'fk', label: 'First kills' },
+  { key: 'fd', label: 'First deaths', lowerIsBetter: true },
+  { key: 'kast', label: 'KAST' },
+  { key: 'adr', label: 'ADR' },
+  { key: 'hs', label: 'HS%' },
+]
+
 function parseCsvLine(line) {
   const values = []
   let value = ''
@@ -327,6 +339,11 @@ function buildPlayerPerformance(team = '') {
         ...averagePlayerMetrics(rows),
         kills: mean(rows.map((row) => row.kills)),
         deaths: mean(rows.map((row) => row.deaths)),
+        kdr: mean(rows.map((row) => (
+          row.deaths > 0 && Number.isFinite(row.kills)
+            ? row.kills / row.deaths
+            : null
+        ))),
         assists: mean(rows.map((row) => row.assists)),
         fk: mean(rows.map((row) => row.fk)),
         fd: mean(rows.map((row) => row.fd)),
@@ -345,7 +362,7 @@ function buildPlayerPerformance(team = '') {
 function formatPlayerMetric(key, value) {
   if (value === null || !Number.isFinite(value)) return '--'
   if (key === 'kast' || key === 'hs') return `${(value * 100).toFixed(1)}%`
-  if (key === 'rating' || key === 'kda') return value.toFixed(2)
+  if (key === 'rating' || key === 'kda' || key === 'kdr') return value.toFixed(2)
   return value.toFixed(1)
 }
 
@@ -1128,6 +1145,242 @@ function PlayersPanel({ team, filterable = false }) {
   )
 }
 
+const compareChartColors = ['#74a7ff', '#e0a85b', '#5bc4a7', '#d77ab5', '#b6a2ed']
+
+function getBestPlayerKeys(players, metric) {
+  const values = players
+    .map((player) => player.averages[metric.key])
+    .filter(Number.isFinite)
+  if (!values.length) return new Set()
+  const bestValue = metric.lowerIsBetter ? Math.min(...values) : Math.max(...values)
+
+  return new Set(players
+    .filter((player) => player.averages[metric.key] === bestValue)
+    .map((player) => player.key))
+}
+
+function buildCompareRadarData(players) {
+  return playerCompareMetrics.map((metric) => {
+    const values = players.map((player) => player.averages[metric.key])
+    const validValues = values.filter(Number.isFinite)
+    const minimum = validValues.length ? Math.min(...validValues) : null
+    const maximum = validValues.length ? Math.max(...validValues) : null
+
+    return {
+      metric: metric.label,
+      ...Object.fromEntries(players.map((player, index) => {
+        const value = values[index]
+        const span = maximum - minimum
+        const score = !Number.isFinite(value)
+          ? null
+          : span === 0
+            ? 100
+            : ((metric.lowerIsBetter ? maximum - value : value - minimum) / span) * 100
+
+        return [`player${index}`, score]
+      })),
+      ...Object.fromEntries(players.map((player, index) => [
+        `player${index}Raw`,
+        values[index],
+      ])),
+    }
+  })
+}
+
+function CompareRadarTooltip({ active, payload, players }) {
+  if (!active || !payload?.length) return null
+
+  const data = payload[0].payload
+  return (
+    <div className="player-radar-tooltip">
+      <strong>{data.metric}</strong>
+      {players.map((player, index) => (
+        <div key={player.key}>
+          <span>{player.name}</span>
+          <span>
+            {formatPlayerMetric(playerCompareMetrics.find(
+              ({ label }) => label === data.metric,
+            )?.key, data[`player${index}Raw`])}
+            {Number.isFinite(data[`player${index}`])
+              ? ` · ${data[`player${index}`].toFixed(0)} index`
+              : ''}
+          </span>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function PlayerComparePanel() {
+  const { players } = buildPlayerPerformance()
+  const [primaryKey, setPrimaryKey] = useState(players[0]?.key || '')
+  const [additionalKeys, setAdditionalKeys] = useState([])
+  const [pendingKey, setPendingKey] = useState('')
+  const primaryPlayer = players.find(({ key }) => key === primaryKey)
+  const comparedPlayers = [
+    primaryPlayer,
+    ...additionalKeys
+      .map((key) => players.find((player) => player.key === key))
+      .filter(Boolean),
+  ].filter(Boolean)
+  const radarData = buildCompareRadarData(comparedPlayers)
+  const availablePlayers = players.filter(({ key }) =>
+    key !== primaryKey && !additionalKeys.includes(key),
+  )
+
+  function selectPrimary(key) {
+    setPrimaryKey(key)
+    setAdditionalKeys((current) => current.filter((playerKey) => playerKey !== key))
+    setPendingKey('')
+  }
+
+  function addPlayer() {
+    if (
+      !pendingKey
+      || comparedPlayers.length >= 5
+      || comparedPlayers.some((player) => player.key === pendingKey)
+    ) return
+    setAdditionalKeys((current) => [...current, pendingKey])
+    setPendingKey('')
+  }
+
+  return (
+    <section className="player-compare">
+      <div className="panel-heading">
+        <h2>COMPARE PLAYERS</h2>
+        <span>{comparedPlayers.length} / 5 players</span>
+      </div>
+      <div className="player-compare-controls">
+        <label>
+          <span>STARTING PLAYER</span>
+          <select
+            value={primaryKey}
+            onChange={(event) => selectPrimary(event.target.value)}
+          >
+            {players.map((player) => (
+              <option key={player.key} value={player.key}>
+                {player.name} · {player.team}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          <span>ADD PLAYER</span>
+          <select
+            value={pendingKey}
+            onChange={(event) => setPendingKey(event.target.value)}
+            disabled={comparedPlayers.length >= 5 || availablePlayers.length === 0}
+          >
+            <option value="">Select a player</option>
+            {availablePlayers.map((player) => (
+              <option key={player.key} value={player.key}>
+                {player.name} · {player.team}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button
+          type="button"
+          className="player-compare-add"
+          onClick={addPlayer}
+          disabled={!pendingKey || comparedPlayers.length >= 5}
+        >
+          Add player
+        </button>
+      </div>
+
+      {comparedPlayers.length ? (
+        <>
+          <div className="player-compare-table-wrapper">
+            <table className="player-compare-table">
+              <thead>
+                <tr>
+                  <th>STAT</th>
+                  {comparedPlayers.map((player, index) => (
+                    <th key={player.key}>
+                      <span>{player.name}</span>
+                      <small>{player.team}</small>
+                      {index > 0 && (
+                        <button
+                          type="button"
+                          className="player-compare-remove"
+                          aria-label={`Remove ${player.name}`}
+                          onClick={() => setAdditionalKeys((current) =>
+                            current.filter((key) => key !== player.key),
+                          )}
+                        >
+                          Remove
+                        </button>
+                      )}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {playerCompareMetrics.map((metric) => {
+                  const bestPlayerKeys = getBestPlayerKeys(comparedPlayers, metric)
+                  return (
+                    <tr key={metric.key}>
+                      <th>{metric.label}</th>
+                      {comparedPlayers.map((player) => (
+                        <td
+                          key={player.key}
+                          className={bestPlayerKeys.has(player.key) ? 'best-value' : ''}
+                          title={bestPlayerKeys.has(player.key) ? 'Best in this comparison' : undefined}
+                        >
+                          {formatPlayerMetric(metric.key, player.averages[metric.key])}
+                        </td>
+                      ))}
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          <div className="player-compare-chart">
+            <div className="player-chart-heading">
+              <div>
+                <h3>Player profile comparison</h3>
+                <span>Each stat is scaled within this comparison; 100 marks the best value.</span>
+              </div>
+            </div>
+            <ResponsiveContainer width="100%" height={380}>
+              <RadarChart data={radarData} outerRadius="68%">
+                <PolarGrid stroke="#343639" />
+                <PolarAngleAxis dataKey="metric" tick={{ fill: '#a6a8aa', fontSize: 10 }} />
+                <PolarRadiusAxis
+                  angle={30}
+                  domain={[0, 100]}
+                  tick={{ fill: '#777a7d', fontSize: 9 }}
+                  tickFormatter={(value) => Math.round(value)}
+                />
+                <Tooltip content={<CompareRadarTooltip players={comparedPlayers} />} />
+                {comparedPlayers.map((player, index) => (
+                  <Radar
+                    key={player.key}
+                    name={`${player.name} · ${player.team}`}
+                    dataKey={`player${index}`}
+                    stroke={compareChartColors[index]}
+                    fill={compareChartColors[index]}
+                    fillOpacity={0.12}
+                  />
+                ))}
+                <Legend />
+              </RadarChart>
+            </ResponsiveContainer>
+          </div>
+        </>
+      ) : (
+        <p className="player-compare-empty">No player stats are available to compare.</p>
+      )}
+      <p className="player-compare-note">
+        Best values are highlighted per stat; lower deaths and first deaths rank higher.
+        Radar scores are relative to the selected players.
+      </p>
+    </section>
+  )
+}
+
 function DashboardNavigation({ activePage }) {
   const baseUrl = import.meta.env.BASE_URL
 
@@ -1154,6 +1407,13 @@ function DashboardNavigation({ activePage }) {
           aria-current={activePage === 'player' ? 'page' : undefined}
         >
           Player
+        </a>
+        <a
+          className={activePage === 'compare' ? 'active' : ''}
+          href={`${baseUrl}compare.html`}
+          aria-current={activePage === 'compare' ? 'page' : undefined}
+        >
+          Compare
         </a>
       </div>
       <a
@@ -1622,9 +1882,27 @@ function PlayerAnalyticsDashboard() {
   )
 }
 
+function PlayerCompareDashboard() {
+  return (
+    <>
+      <DashboardNavigation activePage="compare" />
+      <main className="app">
+        <header className="dashboard-header">
+          <div>
+            <p className="eyebrow">VALORANT / PLAYER ANALYTICS</p>
+            <h1>Compare players</h1>
+          </div>
+        </header>
+        <PlayerComparePanel />
+      </main>
+    </>
+  )
+}
+
 export default function App() {
   const path = window.location.pathname
   if (path.endsWith('/map-analytics.html')) return <MapAnalyticsDashboard />
   if (path.endsWith('/players.html')) return <PlayerAnalyticsDashboard />
+  if (path.endsWith('/compare.html')) return <PlayerCompareDashboard />
   return <TeamDashboard />
 }
