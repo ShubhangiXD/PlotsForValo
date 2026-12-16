@@ -11,6 +11,7 @@ export default defineConfig({
         fileURLToPath(new URL('./index.html', import.meta.url)),
         fileURLToPath(new URL('./map-analytics.html', import.meta.url)),
         fileURLToPath(new URL('./players.html', import.meta.url)),
+        fileURLToPath(new URL('./compare.html', import.meta.url)),
       ],
     },
   },

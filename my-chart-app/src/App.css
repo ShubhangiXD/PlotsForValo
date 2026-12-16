@@ -214,6 +214,154 @@
   margin-bottom: 12px;
 }
 
+.player-compare {
+  padding: 15px;
+  border: 1px solid #303235;
+  border-radius: 7px;
+  background: #191a1c;
+}
+
+.player-compare-controls {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.player-compare-controls label {
+  display: grid;
+  flex: 1;
+  gap: 6px;
+  color: #888b8e;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.player-compare-controls select,
+.player-compare-add {
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid #383a3d;
+  border-radius: 5px;
+  color: #e7e7e7;
+  background: #1b1c1e;
+  font: inherit;
+}
+
+.player-compare-add {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.player-compare-add:hover:not(:disabled) {
+  border-color: #777a7d;
+}
+
+.player-compare-add:disabled {
+  color: #686b6e;
+  cursor: not-allowed;
+}
+
+.player-compare-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #303235;
+  border-radius: 5px;
+}
+
+.player-compare-table {
+  width: 100%;
+  min-width: 530px;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.player-compare-table th,
+.player-compare-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #292b2d;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.player-compare-table thead th {
+  color: #e5e6e7;
+  font-size: 11px;
+  font-weight: 600;
+  vertical-align: top;
+}
+
+.player-compare-table thead th:first-child,
+.player-compare-table tbody th {
+  text-align: left;
+}
+
+.player-compare-table thead th:first-child {
+  color: #888b8e;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+}
+
+.player-compare-table thead th span,
+.player-compare-table thead th small {
+  display: block;
+}
+
+.player-compare-table thead th small {
+  margin-top: 3px;
+  color: #85888b;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.player-compare-table tbody th {
+  color: #a6a8aa;
+  font-weight: 500;
+}
+
+.player-compare-table tbody td {
+  color: #b7b9bb;
+  font-variant-numeric: tabular-nums;
+}
+
+.player-compare-table tbody td.best-value {
+  color: #c3d487;
+  background: rgb(195 212 135 / 8%);
+  font-weight: 700;
+}
+
+.player-compare-remove {
+  margin-top: 7px;
+  padding: 3px 6px;
+  border: 1px solid #383a3d;
+  border-radius: 4px;
+  color: #85888b;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 9px;
+}
+
+.player-compare-remove:hover {
+  color: #e5e6e7;
+}
+
+.player-compare-chart {
+  margin-top: 14px;
+  padding: 12px 8px 0;
+  border: 1px solid #303235;
+  border-radius: 5px;
+  background: #151618;
+}
+
+.player-compare-note,
+.player-compare-empty {
+  margin: 10px 0 0;
+  color: #777a7d;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
 .player-filter-row {
   display: flex;
   justify-content: flex-end;
@@ -891,6 +1039,19 @@
 
   .dashboard-grid {
     grid-template-columns: 1fr;
+  }
+
+  .player-compare-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .player-compare-controls label {
+    width: 100%;
+  }
+
+  .player-compare-add {
+    align-self: flex-start;
   }
 
   .player-chart-heading {
